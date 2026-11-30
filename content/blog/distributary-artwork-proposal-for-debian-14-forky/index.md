@@ -18,6 +18,10 @@ the dark version, a gold river forking over dark green land with the Debian
 logo; on the right, the light version, the same river as green ink on pale
 paper" /></a>
 
+[Download it here](https://samueloph.dev/debian-distributary-theme/), or [edit
+it with your own colors
+here](https://samueloph.dev/debian-distributary-theme/editor/).
+
 In hydrology, a *distributary* is a channel that forks away from a river and
 flows on to the sea, the opposite of a tributary. Debian is the river much of
 the Linux world forks from, so for a release called forky, that is my proposal
